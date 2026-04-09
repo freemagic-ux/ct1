@@ -1,0 +1,5 @@
+{
+  "name": "错题本 - 举一反三",
+  "description": "基于大模型的智能错题本，支持OCR识别、自动生成相似题（举一反三）、错题管理与PDF打印导出。",
+  "requestFramePermissions": ["camera"]
+}
